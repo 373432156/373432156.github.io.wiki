@@ -1,1 +1,5 @@
-(～ o ～)~zZ
+# [Linux](https://github.com/373432156/373432156.github.io/wiki/Linux)
+## [Memory](https://github.com/373432156/373432156.github.io/wiki/Memory)
+## [Filesystem](https://github.com/373432156/373432156.github.io/wiki/Filesystem)
+## [CPU](https://github.com/373432156/373432156.github.io/wiki/CPU)
+## [Bootloader](https://github.com/373432156/373432156.github.io/wiki/Bootloader)
